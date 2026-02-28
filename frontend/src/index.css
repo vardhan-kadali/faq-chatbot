@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    background: #080B14;
+    color: #E2E8F0;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #3A4460; border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: #60A5FA; }
+
+  /* Light mode */
+  .light body {
+    background: #F0F4FF;
+    color: #1C2233;
+  }
+}
+
+@layer components {
+  /* Glass panel effect */
+  .glass {
+    background: rgba(20, 24, 37, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .glass-light {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.9);
+  }
+
+  /* Glow effects */
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+  }
+
+  .glow-green {
+    box-shadow: 0 0 16px rgba(16, 185, 129, 0.2);
+  }
+
+  /* Message animations */
+  .msg-enter {
+    animation: fadeUp 0.35s ease-out forwards;
+  }
+
+  /* Score bar gradient */
+  .score-bar {
+    background: linear-gradient(90deg, #3B82F6, #10B981);
+  }
+
+  /* Dot loader */
+  .dot-1 { animation: pulseDot 1.4s infinite ease-in-out; }
+  .dot-2 { animation: pulseDot 1.4s 0.2s infinite ease-in-out; }
+  .dot-3 { animation: pulseDot 1.4s 0.4s infinite ease-in-out; }
+
+  /* Sidebar active */
+  .sidebar-item-active {
+    @apply bg-azure-600 bg-opacity-20 text-azure-400;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #60A5FA 0%, #34D399 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-grid {
+    background-image: 
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .bg-grid-light {
+    background-image: 
+      linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

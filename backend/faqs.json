@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click on 'Forgot Password' on the login page. Enter your registered email address and we'll send you a password reset link. The link expires in 24 hours. If you don't receive the email, check your spam folder."
+  },
+  {
+    "id": "2",
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Creating an account is simple! Click 'Sign Up' on our homepage, fill in your name, email, and choose a password. You'll receive a verification email — click the link to activate your account. The whole process takes less than 2 minutes."
+  },
+  {
+    "id": "3",
+    "category": "Account",
+    "question": "How do I update my profile information?",
+    "answer": "Log in to your account, then navigate to Settings > Profile. You can update your name, email, phone number, profile picture, and other personal details. Click 'Save Changes' when you're done."
+  },
+  {
+    "id": "4",
+    "category": "Account",
+    "question": "How do I delete my account?",
+    "answer": "To delete your account, go to Settings > Account > Delete Account. Please note this action is irreversible and all your data will be permanently removed. You'll need to confirm your password and reason for leaving. Contact support if you need assistance."
+  },
+  {
+    "id": "5",
+    "category": "Billing",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit and debit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, Google Pay, and bank transfers. All payments are processed securely through Stripe with 256-bit SSL encryption."
+  },
+  {
+    "id": "6",
+    "category": "Billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "You can cancel your subscription anytime from Settings > Billing > Cancel Subscription. Your plan remains active until the end of the current billing period. No refunds are issued for partial months, but you won't be charged again after cancellation."
+  },
+  {
+    "id": "7",
+    "category": "Billing",
+    "question": "Can I get a refund?",
+    "answer": "We offer a 30-day money-back guarantee on all new subscriptions. If you're not satisfied, contact our support team within 30 days of purchase with your order ID. Refunds are processed within 5-7 business days to your original payment method."
+  },
+  {
+    "id": "8",
+    "category": "Billing",
+    "question": "How do I upgrade or downgrade my plan?",
+    "answer": "Go to Settings > Billing > Change Plan to view all available plans. Upgrades take effect immediately with prorated billing. Downgrades take effect at the start of your next billing cycle. You can compare plan features on our pricing page."
+  },
+  {
+    "id": "9",
+    "category": "Technical",
+    "question": "Which browsers are supported?",
+    "answer": "We support the latest versions of Chrome, Firefox, Safari, and Edge. For the best experience, we recommend Chrome or Firefox. Internet Explorer is not supported. Make sure your browser is updated for optimal performance and security."
+  },
+  {
+    "id": "10",
+    "category": "Technical",
+    "question": "Is there a mobile app available?",
+    "answer": "Yes! Our mobile app is available for both iOS (App Store) and Android (Google Play). The app offers full feature parity with the web version plus exclusive mobile features like offline mode, push notifications, and biometric login."
+  },
+  {
+    "id": "11",
+    "category": "Technical",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Two-factor authentication (2FA) adds an extra layer of security. Go to Settings > Security > Two-Factor Authentication and click Enable. You can use an authenticator app (Google Authenticator, Authy) or receive SMS codes. We strongly recommend enabling 2FA."
+  },
+  {
+    "id": "12",
+    "category": "Technical",
+    "question": "What should I do if the app is not loading?",
+    "answer": "Try these steps: 1) Clear your browser cache and cookies, 2) Disable browser extensions temporarily, 3) Try a different browser or incognito mode, 4) Check our status page for any ongoing issues, 5) Restart your router. If the problem persists, contact support with your browser and OS details."
+  },
+  {
+    "id": "13",
+    "category": "Privacy",
+    "question": "How is my data protected?",
+    "answer": "We take data security seriously. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We are SOC 2 Type II certified and GDPR compliant. We never sell your personal data to third parties. Regular security audits and penetration testing ensure your data stays safe."
+  },
+  {
+    "id": "14",
+    "category": "Privacy",
+    "question": "What data do you collect about me?",
+    "answer": "We collect information you provide (name, email, profile data), usage data (features used, session duration), device info (browser type, OS), and payment info (processed by Stripe, we don't store card numbers). See our Privacy Policy for the complete list and how we use it."
+  },
+  {
+    "id": "15",
+    "category": "Privacy",
+    "question": "Can I export my data?",
+    "answer": "Yes, you have the right to export all your data. Go to Settings > Privacy > Export Data. We'll prepare a ZIP archive containing all your account information, activity history, and content. You'll receive an email with a download link within 24 hours."
+  },
+  {
+    "id": "16",
+    "category": "Support",
+    "question": "How do I contact customer support?",
+    "answer": "You can reach our support team via: Email at support@example.com (response within 24 hours), Live chat (available 9 AM - 6 PM EST, Monday-Friday), or our Help Center for self-service articles. Pro and Enterprise users get priority support with faster response times."
+  },
+  {
+    "id": "17",
+    "category": "Support",
+    "question": "What are your support hours?",
+    "answer": "Our support team is available Monday through Friday, 9 AM to 6 PM Eastern Time. For urgent issues, Enterprise customers have access to 24/7 emergency support. Our Help Center and AI chatbot are available around the clock for instant assistance."
+  },
+  {
+    "id": "18",
+    "category": "Features",
+    "question": "How do I integrate with third-party apps?",
+    "answer": "We support 100+ integrations including Slack, Zapier, Google Workspace, Microsoft 365, Salesforce, and more. Go to Settings > Integrations to browse and connect apps. We also offer a REST API and webhooks for custom integrations. Check our API documentation for details."
+  },
+  {
+    "id": "19",
+    "category": "Features",
+    "question": "Is there a free trial available?",
+    "answer": "Yes! We offer a 14-day free trial on all paid plans — no credit card required. You'll have access to all features during the trial. After 14 days, choose a plan to continue or your account automatically switches to our free tier with limited features."
+  },
+  {
+    "id": "20",
+    "category": "Features",
+    "question": "How many users can I add to my team?",
+    "answer": "Team size depends on your plan: Starter allows up to 5 users, Professional up to 25 users, and Enterprise has unlimited users. Each additional user beyond your plan limit incurs a per-seat charge. Admins can manage team members in Settings > Team."
+  }
+]
